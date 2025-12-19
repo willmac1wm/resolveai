@@ -1,0 +1,24 @@
+{
+  "app_bundle_id": "com.resolveai.app",
+  "subscription_group": "ResolveAI Plans",
+  "products": [
+    {
+      "id": "resolveai_premium_monthly",
+      "reference_name": "Individual Premium",
+      "type": "auto_renewable_subscription",
+      "price_tier": 9,
+      "price_string": "$8.99",
+      "entitlement_id": "premium_access",
+      "description": "Unlimited rewrites and personal coaching."
+    },
+    {
+      "id": "resolveai_couples_monthly",
+      "reference_name": "Couples Plan",
+      "type": "auto_renewable_subscription",
+      "price_tier": 15,
+      "price_string": "$14.99",
+      "entitlement_id": "couples_access",
+      "description": "Premium access for two partners."
+    }
+  ]
+}

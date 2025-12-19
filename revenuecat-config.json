@@ -1,0 +1,108 @@
+{
+  "appId": "com.resolveai.app",
+  "appName": "ResolveAI",
+  "pricingPlans": {
+    "free": {
+      "tier": "FREE",
+      "price": "$0",
+      "priceNumber": 0,
+      "currency": "USD",
+      "billingPeriod": "month",
+      "features": [
+        "5 rewrites per day",
+        "Basic tone detection",
+        "Standard templates"
+      ],
+      "entitlementId": null,
+      "productId": null
+    },
+    "premium": {
+      "tier": "PREMIUM",
+      "name": "Individual Premium",
+      "price": "$8.99",
+      "priceNumber": 8.99,
+      "currency": "USD",
+      "billingPeriod": "month",
+      "type": "auto_renewable_subscription",
+      "features": [
+        "Unlimited rewrites",
+        "Advanced tone suggestions",
+        "Unlock all templates",
+        "History & Trends",
+        "AI Love Coach access"
+      ],
+      "entitlementId": "premium_access",
+      "productId": "resolveai_premium_monthly",
+      "appStoreProductId": "resolveai_premium_monthly",
+      "playStoreProductId": "resolveai_premium_monthly"
+    },
+    "couples": {
+      "tier": "COUPLES",
+      "name": "Couples Plan",
+      "price": "$14.99",
+      "priceNumber": 14.99,
+      "currency": "USD",
+      "billingPeriod": "month",
+      "type": "auto_renewable_subscription",
+      "features": [
+        "2 Premium Accounts included",
+        "Shared 'Us' Insights",
+        "Daily Connection Questions",
+        "One bill, managed by you",
+        "100% Private Chat History"
+      ],
+      "entitlementId": "couples_access",
+      "productId": "resolveai_couples_monthly",
+      "appStoreProductId": "resolveai_couples_monthly",
+      "playStoreProductId": "resolveai_couples_monthly",
+      "savings": {
+        "vsIndividual": "$2.99/month",
+        "percentage": 17
+      }
+    }
+  },
+  "entitlements": {
+    "premium_access": {
+      "id": "premium_access",
+      "displayName": "Premium Access",
+      "description": "Unlimited rewrites and premium features",
+      "products": ["resolveai_premium_monthly"]
+    },
+    "couples_access": {
+      "id": "couples_access",
+      "displayName": "Couples Plan",
+      "description": "Premium access for two partners",
+      "products": ["resolveai_couples_monthly"]
+    }
+  },
+  "offering": {
+    "name": "Default Offering",
+    "identifier": "default",
+    "products": [
+      "resolveai_premium_monthly",
+      "resolveai_couples_monthly"
+    ]
+  },
+  "subscriptionGroup": {
+    "name": "ResolveAI Plans",
+    "platforms": {
+      "ios": "ResolveAI Plans",
+      "android": "ResolveAI Plans"
+    }
+  },
+  "setup": {
+    "revenueCatProject": "ResolveAI",
+    "iosBundleId": "com.resolveai.app",
+    "androidPackageName": "com.resolveai.app",
+    "environmentVariables": {
+      "ios": "VITE_REVENUECAT_IOS_KEY",
+      "android": "VITE_REVENUECAT_ANDROID_KEY"
+    }
+  },
+  "notes": {
+    "pricingStrategy": "Free tier to encourage upgrades. Couples plan offers ~17% savings vs 2x individual.",
+    "testing": "Use sandbox/test accounts on physical devices. Subscriptions don't work in simulators.",
+    "lastUpdated": "2024"
+  }
+}
+

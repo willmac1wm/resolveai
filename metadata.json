@@ -1,0 +1,7 @@
+{
+  "name": "ResolveAI - Relationship Rewriter",
+  "description": "An AI-powered 'relationship spell-check' that rewrites texts into constructive, healthy language in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
